@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bysciv7nlikqu"]
+
+[ext_resource type="Script" uid="uid://cexbds71g35dg" path="res://universes/intro_world/mini_games/MindBloom/main.gd" id="1"]
+
+[node name="Main" type="Node2D" unique_id=1273764864]
+script = ExtResource("1")

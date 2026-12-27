@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bbwy6qc0bc7k3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o5qli"]
+albedo_color = Color(0.60784316, 0.79607844, 0.60784316, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_7dm0k"]
+material = SubResource("StandardMaterial3D_o5qli")
+size = Vector2(20, 20)
+
+[sub_resource type="Environment" id="Environment_sgp6g"]
+background_mode = 1
+background_color = Color(0.72156864, 0.8901961, 0.9607843, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0wfyh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sugp2"]
+albedo_color = Color(0.4745098, 0.32941177, 0.21960784, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tefeu"]
+albedo_color = Color(0.18039216, 0.54509807, 0.34117648, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_jyhfs"]
+material = SubResource("StandardMaterial3D_tefeu")
+
+[node name="Main" type="Node3D" unique_id=1121266898]
+
+[node name="Ground (MeshInstance3D)" type="MeshInstance3D" parent="." unique_id=400681317]
+mesh = SubResource("PlaneMesh_7dm0k")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1897836883]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 12, 12)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1703530360]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=510116816]
+environment = SubResource("Environment_sgp6g")
+
+[node name="TreeTrunk" type="MeshInstance3D" parent="." unique_id=49586008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CylinderMesh_0wfyh")
+surface_material_override/0 = SubResource("StandardMaterial3D_sugp2")
+
+[node name="TreeLeaves" type="MeshInstance3D" parent="." unique_id=706586231]
+transform = Transform3D(2.9999998, 0, 0, 0, -2.9038785, -0.75331956, 0, 0.75331956, -2.9038785, 0, 2.5, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves2" type="MeshInstance3D" parent="." unique_id=419968294]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0.7, 2.7, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves3" type="MeshInstance3D" parent="." unique_id=1594721663]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7, 2.7, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves4" type="MeshInstance3D" parent="." unique_id=680146800]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 3.8, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves5" type="MeshInstance3D" parent="." unique_id=2052907302]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1, 3, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves6" type="MeshInstance3D" parent="." unique_id=854598704]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1, 3, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeTrunk2" type="MeshInstance3D" parent="." unique_id=1891693957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CylinderMesh_0wfyh")
+surface_material_override/0 = SubResource("StandardMaterial3D_sugp2")
+
+[node name="TreeLeaves7" type="MeshInstance3D" parent="." unique_id=96398299]
+transform = Transform3D(2.9999998, 0, 0, 0, -2.9038785, -0.75331956, 0, 0.75331956, -2.9038785, 0, 2.5, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves8" type="MeshInstance3D" parent="." unique_id=431790452]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0.7, 2.7, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves9" type="MeshInstance3D" parent="." unique_id=772242677]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -0.7, 2.7, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves10" type="MeshInstance3D" parent="." unique_id=1985380215]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 3.8, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves11" type="MeshInstance3D" parent="." unique_id=342354089]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1, 3, 0)
+mesh = SubResource("SphereMesh_jyhfs")
+
+[node name="TreeLeaves12" type="MeshInstance3D" parent="." unique_id=1462594036]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1, 3, 0)
+mesh = SubResource("SphereMesh_jyhfs")

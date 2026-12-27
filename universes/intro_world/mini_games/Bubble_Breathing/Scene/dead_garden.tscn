@@ -1,0 +1,671 @@
+[gd_scene format=3 uid="uid://mgh2f7mhey2i"]
+
+[ext_resource type="Script" uid="uid://d3l6xp02nn4hh" path="res://universes/intro_world/mini_games/Bubble_Breathing/Scripts/dead_garden.gd" id="1_aq1au"]
+[ext_resource type="Texture2D" uid="uid://b48bfmylo53nn" path="res://universes/intro_world/mini_games/Bubble_Breathing/Assets/Garden/Map/Dead_Garden.png" id="1_twxqx"]
+[ext_resource type="Texture2D" uid="uid://cwqy5iks1yevp" path="res://universes/intro_world/mini_games/Bubble_Breathing/Assets/Garden/Flower/Flower.png" id="2_ag2ag"]
+[ext_resource type="PackedScene" uid="uid://i4566dvlrf4y" path="res://universes/intro_world/mini_games/Bubble_Breathing/Scene/player.tscn" id="3_746qh"]
+[ext_resource type="Texture2D" uid="uid://dgu3hlvpcxmnh" path="res://universes/intro_world/mini_games/Bubble_Breathing/Assets/Garden/Flower/Bloomed_flower.png" id="3_aq1au"]
+[ext_resource type="Script" uid="uid://dkeotfuge44sq" path="res://universes/intro_world/mini_games/Bubble_Breathing/Scripts/player.gd" id="4_heqqg"]
+[ext_resource type="PackedScene" uid="uid://jw0igwxkcbr1" path="res://universes/intro_world/mini_games/Bubble_Breathing/Scene/lumi.tscn" id="4_t7dxr"]
+[ext_resource type="Texture2D" uid="uid://b1drakktrylgw" path="res://universes/intro_world/mini_games/Bubble_Breathing/Assets/Garden/Background/Gate.png" id="8_nvnuj"]
+[ext_resource type="Texture2D" uid="uid://c2qj6ytsc5jjy" path="res://universes/intro_world/mini_games/Bubble_Breathing/Assets/Garden/Map/Icon.png" id="8_qs537"]
+[ext_resource type="Texture2D" uid="uid://ctmpb6pp27x87" path="res://universes/intro_world/mini_games/Bubble_Breathing/Assets/Garden/Flower/Glowing Magical Lotus Blossom.png" id="9_t3you"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7h4sf"]
+size = Vector2(53.591114, 49.00463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqwo1"]
+atlas = ExtResource("3_aq1au")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nvnuj"]
+atlas = ExtResource("3_aq1au")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qs537"]
+atlas = ExtResource("3_aq1au")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p5viw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jqwo1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nvnuj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qs537")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p5viw"]
+bg_color = Color(0.92941177, 0.8784314, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.65882355, 0.45882353, 0.8352941, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="FontFile" id="FontFile_jqwo1"]
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/21/0/ascent = 0.0
+cache/0/21/0/descent = 0.0
+cache/0/21/0/underline_position = 0.0
+cache/0/21/0/underline_thickness = 0.0
+cache/0/21/0/scale = 1.0
+cache/0/20/0/ascent = 0.0
+cache/0/20/0/descent = 0.0
+cache/0/20/0/underline_position = 0.0
+cache/0/20/0/underline_thickness = 0.0
+cache/0/20/0/scale = 1.0
+cache/0/19/0/ascent = 0.0
+cache/0/19/0/descent = 0.0
+cache/0/19/0/underline_position = 0.0
+cache/0/19/0/underline_thickness = 0.0
+cache/0/19/0/scale = 1.0
+cache/0/18/0/ascent = 0.0
+cache/0/18/0/descent = 0.0
+cache/0/18/0/underline_position = 0.0
+cache/0/18/0/underline_thickness = 0.0
+cache/0/18/0/scale = 1.0
+cache/0/17/0/ascent = 0.0
+cache/0/17/0/descent = 0.0
+cache/0/17/0/underline_position = 0.0
+cache/0/17/0/underline_thickness = 0.0
+cache/0/17/0/scale = 1.0
+cache/0/15/0/ascent = 0.0
+cache/0/15/0/descent = 0.0
+cache/0/15/0/underline_position = 0.0
+cache/0/15/0/underline_thickness = 0.0
+cache/0/15/0/scale = 1.0
+cache/0/14/0/ascent = 0.0
+cache/0/14/0/descent = 0.0
+cache/0/14/0/underline_position = 0.0
+cache/0/14/0/underline_thickness = 0.0
+cache/0/14/0/scale = 1.0
+cache/0/13/0/ascent = 0.0
+cache/0/13/0/descent = 0.0
+cache/0/13/0/underline_position = 0.0
+cache/0/13/0/underline_thickness = 0.0
+cache/0/13/0/scale = 1.0
+cache/0/12/0/ascent = 0.0
+cache/0/12/0/descent = 0.0
+cache/0/12/0/underline_position = 0.0
+cache/0/12/0/underline_thickness = 0.0
+cache/0/12/0/scale = 1.0
+cache/0/11/0/ascent = 0.0
+cache/0/11/0/descent = 0.0
+cache/0/11/0/underline_position = 0.0
+cache/0/11/0/underline_thickness = 0.0
+cache/0/11/0/scale = 1.0
+cache/0/10/0/ascent = 0.0
+cache/0/10/0/descent = 0.0
+cache/0/10/0/underline_position = 0.0
+cache/0/10/0/underline_thickness = 0.0
+cache/0/10/0/scale = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uj04i"]
+bg_color = Color(0.9987053, 0.926044, 0.9169292, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.6, 0.35686275, 0.8039216, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jq4yp"]
+bg_color = Color(0.59607846, 0.34117648, 0.8352941, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.9098039, 0.78431374, 1, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cawpm"]
+bg_color = Color(0.45882353, 0.2509804, 0.6745098, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7h2c3"]
+bg_color = Color(0.7058824, 0.47843137, 0.9098039, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ch68e"]
+bg_color = Color(0.59607846, 0.34117648, 0.8352941, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.9098039, 0.78431374, 1, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ky23"]
+bg_color = Color(0.45882353, 0.2509804, 0.6745098, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3yvui"]
+bg_color = Color(0.7058824, 0.47843137, 0.9098039, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jc63w"]
+bg_color = Color(1, 0.9372549, 0.827451, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.6, 0.35686275, 0.8039216, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t3you"]
+bg_color = Color(0.59607846, 0.34117648, 0.8352941, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.9098039, 0.78431374, 1, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u6lhf"]
+bg_color = Color(0.45882353, 0.2509804, 0.6745098, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aaca1"]
+bg_color = Color(0.7058824, 0.47843137, 0.9098039, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="Animation" id="Animation_taguv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_t3you"]
+resource_name = "welcome_fade"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_taguv"]
+_data = {
+&"RESET": SubResource("Animation_taguv"),
+&"welcome_fade": SubResource("Animation_t3you")
+}
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_uj04i"]
+a = Vector2(399.77243, 328.6394)
+b = Vector2(416.90555, -552.4211)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_p5viw"]
+a = Vector2(146, -708)
+b = Vector2(115, 867)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_jc63w"]
+a = Vector2(1488, -637)
+b = Vector2(-32, -593)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_7h7mn"]
+a = Vector2(1540, 475)
+b = Vector2(-132, 769)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj04i"]
+size = Vector2(300, 329)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p5viw"]
+size = Vector2(625, 314.75)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uj04i"]
+radius = 100.89599
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_uj04i"]
+radius = 95.0
+height = 318.0
+
+[node name="DeadGarden" type="Node2D" unique_id=1106123261]
+script = ExtResource("1_aq1au")
+
+[node name="GardenMap" type="Sprite2D" parent="." unique_id=464960497]
+position = Vector2(769, 106)
+scale = Vector2(1.5758966, 1.5640244)
+texture = ExtResource("1_twxqx")
+
+[node name="FlowerInteraction" type="Area2D" parent="." unique_id=1529622097]
+
+[node name="FlowerSprite" type="Sprite2D" parent="FlowerInteraction" unique_id=1773597754]
+position = Vector2(981, -78.5)
+scale = Vector2(1.0504197, 0.90254235)
+texture = ExtResource("2_ag2ag")
+region_enabled = true
+region_rect = Rect2(13.5, 622.125, 238.5, 236.25)
+region_filter_clip_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FlowerInteraction" unique_id=928270341]
+position = Vector2(983.00006, -79)
+scale = Vector2(4.7199984, 4.3199997)
+shape = SubResource("RectangleShape2D_7h4sf")
+
+[node name="FlowerGlow" type="AnimatedSprite2D" parent="FlowerInteraction" unique_id=1909869117]
+visible = false
+position = Vector2(996.00006, -101)
+scale = Vector2(0.5058594, 0.45214844)
+sprite_frames = SubResource("SpriteFrames_p5viw")
+frame_progress = 0.9952978
+
+[node name="Player" parent="." unique_id=106496430 instance=ExtResource("3_746qh")]
+position = Vector2(22, -29)
+script = ExtResource("4_heqqg")
+
+[node name="Lumi" parent="Player" unique_id=1675730019 instance=ExtResource("4_t7dxr")]
+position = Vector2(113, -77)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1605822874]
+position = Vector2(230, 443)
+limit_left = -180
+limit_top = -930
+limit_right = 1700
+limit_bottom = 1100
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=128123016]
+
+[node name="InteractionPanel" type="Panel" parent="CanvasLayer" unique_id=1056215867]
+offset_left = 277.0
+offset_top = 7.0
+offset_right = 694.3334
+offset_bottom = 85.66667
+scale = Vector2(1.5, 1.5)
+theme_override_styles/panel = SubResource("StyleBoxFlat_p5viw")
+
+[node name="InteractionLabel" type="Label" parent="CanvasLayer/InteractionPanel" unique_id=248575952]
+modulate = Color(0.6, 0.35686275, 0.8039216, 1)
+custom_minimum_size = Vector2(5, 5)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -204.66669
+offset_top = -36.000004
+offset_right = 206.66663
+offset_bottom = 37.333336
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontFile_jqwo1")
+theme_override_font_sizes/font_size = 12
+text = "Press E to restore the flower"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ExitButton" type="TextureButton" parent="CanvasLayer" unique_id=1451201183]
+offset_left = 10.0
+offset_top = 4.0
+offset_right = 81.0
+offset_bottom = 74.0
+texture_normal = ExtResource("8_qs537")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="Label" type="Label" parent="CanvasLayer/ExitButton" unique_id=1939568572]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 63.0
+offset_right = 87.0
+offset_bottom = 86.0
+text = "Exit Garden"
+
+[node name="ExitConfirmation" type="Panel" parent="CanvasLayer" unique_id=1713290923]
+visible = false
+offset_left = 354.0
+offset_top = 14.0
+offset_right = 804.0
+offset_bottom = 175.0
+
+[node name="ConfirmationLabel" type="Label" parent="CanvasLayer/ExitConfirmation" unique_id=1617164298]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 19.0
+offset_right = 418.0
+offset_bottom = 68.0
+text = "Are you sure you want to leave this garden?🤔
+"
+
+[node name="StayButton" type="Button" parent="CanvasLayer/ExitConfirmation" unique_id=1473845578]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 52.0
+offset_right = 319.0
+offset_bottom = 94.0
+text = "Stay in Dead Garden🍂
+
+"
+
+[node name="ConfirmExitButton" type="Button" parent="CanvasLayer/ExitConfirmation" unique_id=858619685]
+layout_mode = 0
+offset_left = 147.0
+offset_top = 105.0
+offset_right = 299.0
+offset_bottom = 148.0
+text = "Back to Lumora🗺️
+
+
+"
+
+[node name="CompletionPopup" type="Control" parent="CanvasLayer" unique_id=958776223]
+visible = false
+layout_mode = 3
+anchor_right = 0.87100005
+anchor_bottom = 0.694
+offset_right = -0.39208984
+offset_bottom = 0.28799438
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="CanvasLayer/CompletionPopup" unique_id=2082657888]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -26.0
+offset_top = -21.0
+offset_right = 165.0
+offset_bottom = 226.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="PopupPanel" type="Panel" parent="CanvasLayer/CompletionPopup" unique_id=1913452683]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 289.0
+offset_top = 96.0
+offset_right = -123.0
+offset_bottom = 134.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uj04i")
+
+[node name="MainLayout" type="VBoxContainer" parent="CanvasLayer/CompletionPopup/PopupPanel" unique_id=1709754487]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 13
+
+[node name="FlowerIcon" type="TextureRect" parent="CanvasLayer/CompletionPopup/PopupPanel/MainLayout" unique_id=1362460342]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture = ExtResource("9_t3you")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heading" type="Label" parent="CanvasLayer/CompletionPopup/PopupPanel/MainLayout" unique_id=274637341]
+modulate = Color(0.6, 0.35686275, 0.8039216, 1)
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_font_sizes/font_size = 38
+text = "Garden Restored!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Congratulations" type="Label" parent="CanvasLayer/CompletionPopup/PopupPanel/MainLayout" unique_id=1655724840]
+modulate = Color(0.36078432, 0.16862746, 0.88235295, 1)
+custom_minimum_size = Vector2(450, 80)
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_font_sizes/font_size = 28
+text = "Congratulations!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Description" type="Label" parent="CanvasLayer/CompletionPopup/PopupPanel/MainLayout" unique_id=1968596226]
+modulate = Color(0.63123393, 0.3133544, 1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Your care and patience brought this flower back to life!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContinueGardenButton" type="Button" parent="CanvasLayer/CompletionPopup/PopupPanel/MainLayout" unique_id=1350358683]
+custom_minimum_size = Vector2(300, 55)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_jq4yp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cawpm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7h2c3")
+text = "Continue Restoring Garden 🍂"
+
+[node name="ReturnLumoraButton" type="Button" parent="CanvasLayer/CompletionPopup/PopupPanel/MainLayout" unique_id=66400872]
+custom_minimum_size = Vector2(300, 55)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_ch68e")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ky23")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3yvui")
+text = "Return to Lumora 🗺️"
+
+[node name="WelcomePopup" type="Control" parent="CanvasLayer" unique_id=2119032095]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="CanvasLayer/WelcomePopup" unique_id=482946993]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="WelcomePanel" type="Panel" parent="CanvasLayer/WelcomePopup" unique_id=1229612116]
+custom_minimum_size = Vector2(650, 500)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = -250.0
+offset_right = 325.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jc63w")
+
+[node name="MainLayout" type="VBoxContainer" parent="CanvasLayer/WelcomePopup/WelcomePanel" unique_id=1414045292]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 18
+
+[node name="FlowerIcon" type="TextureRect" parent="CanvasLayer/WelcomePopup/WelcomePanel/MainLayout" unique_id=490596332]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture = ExtResource("9_t3you")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heading" type="Label" parent="CanvasLayer/WelcomePopup/WelcomePanel/MainLayout" unique_id=2052770060]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5254902, 0.32156864, 0.6784314, 1)
+theme_override_font_sizes/font_size = 32
+text = "WELCOME TO THE DEAD GARDEN!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="CanvasLayer/WelcomePopup/WelcomePanel/MainLayout" unique_id=2094238496]
+custom_minimum_size = Vector2(2, 2)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5254902, 0.32156864, 0.627451, 1)
+theme_override_font_sizes/font_size = 19
+text = "Once a beautiful garden, now waiting for a little care and kindness.
+
+Take a deep breath, nurture the flowers,
+and bring this garden back to life, one little step at a time.
+
+✨ Every small effort brings new life!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="StartButton" type="Button" parent="CanvasLayer/WelcomePopup/WelcomePanel/MainLayout" unique_id=244883296]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_t3you")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u6lhf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_aaca1")
+text = "LET'S RESTORE THE GARDEN!"
+
+[node name="WelcomeAnimation" type="AnimationPlayer" parent="CanvasLayer/WelcomePopup" unique_id=2094829673]
+libraries/ = SubResource("AnimationLibrary_taguv")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=411599451]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=329293454]
+position = Vector2(769, 106)
+scale = Vector2(1.5758966, 1.5640244)
+shape = SubResource("SegmentShape2D_uj04i")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1577197427]
+shape = SubResource("SegmentShape2D_p5viw")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1408433262]
+shape = SubResource("SegmentShape2D_jc63w")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1866337048]
+shape = SubResource("SegmentShape2D_7h7mn")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=902438695]
+position = Vector2(167, -200.5)
+shape = SubResource("RectangleShape2D_uj04i")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D" unique_id=1032934445]
+position = Vector2(692.5, 526.375)
+shape = SubResource("RectangleShape2D_p5viw")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D" unique_id=1822446255]
+position = Vector2(986, -70)
+shape = SubResource("CircleShape2D_uj04i")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D" unique_id=977290529]
+position = Vector2(1380, 393)
+shape = SubResource("CapsuleShape2D_uj04i")
+
+[node name="Gate" type="Sprite2D" parent="StaticBody2D" unique_id=670184424]
+position = Vector2(255.00003, 339)
+scale = Vector2(0.5519737, 0.5496645)
+texture = ExtResource("8_nvnuj")
+
+[connection signal="body_entered" from="FlowerInteraction" to="." method="_on_flower_interaction_body_entered"]
+[connection signal="body_exited" from="FlowerInteraction" to="." method="_on_flower_interaction_body_exited"]
+[connection signal="pressed" from="CanvasLayer/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/ExitConfirmation/StayButton" to="." method="_on_stay_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/ExitConfirmation/ConfirmExitButton" to="." method="_on_confirm_exit_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/CompletionPopup/PopupPanel/MainLayout/ContinueGardenButton" to="." method="_on_continue_garden_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/CompletionPopup/PopupPanel/MainLayout/ReturnLumoraButton" to="." method="_on_return_lumora_button_pressed"]

@@ -1,0 +1,389 @@
+[gd_scene format=3 uid="uid://dspfi22kmhhnj"]
+
+[ext_resource type="FontFile" uid="uid://brlpah8s1ycxy" path="res://universes/intro_world/mini_games/still-pond/assets/ui/DejaVuSans-Bold.ttf" id="1"]
+[ext_resource type="Script" uid="uid://dkdt6tbcnwsq7" path="res://universes/intro_world/mini_games/still-pond/scripts/ui.gd" id="2"]
+[ext_resource type="Theme" uid="uid://dehbx0e0p4wvt" path="res://universes/intro_world/mini_games/still-pond/scenes/ui_theme.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dr87gowhkx7pq" path="res://universes/intro_world/mini_games/still-pond/assets/ui/lumi_face.png" id="4"]
+[ext_resource type="Script" uid="uid://xtr16vnk5lan" path="res://universes/intro_world/mini_games/still-pond/scripts/timer_ring.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://cd8bfapgvp6y6" path="res://universes/intro_world/mini_games/still-pond/assets/ui/icon_light.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dau2mf6vqedfm" path="res://universes/intro_world/mini_games/still-pond/assets/props/moon_lotus.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://8agqhvr6wa0o" path="res://universes/intro_world/mini_games/still-pond/assets/ui/icon_streak.png" id="8"]
+
+[sub_resource type="StyleBoxFlat" id="gold"]
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+bg_color = Color(0.133, 0.102, 0.204, 0.94)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.98, 0.82, 0.47, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="row"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.23, 0.18, 0.34, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="UI" type="CanvasLayer" unique_id=1535737549]
+layer = 2
+script = ExtResource("2")
+
+[node name="Root" type="Control" parent="." unique_id=1353365319]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("3")
+
+[node name="QuestPanel" type="PanelContainer" parent="Root" unique_id=848365408]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 360.0
+offset_bottom = 98.0
+mouse_filter = 2
+
+[node name="V" type="VBoxContainer" parent="Root/QuestPanel" unique_id=82976986]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Title" type="Label" parent="Root/QuestPanel/V" unique_id=1962021135]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.82, 0.47, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 18
+text = "QUEST · The Still Pond"
+
+[node name="Goal" type="Label" parent="Root/QuestPanel/V" unique_id=1262930071]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Rest your phone for 30 minutes"
+
+[node name="Dialogue" type="PanelContainer" parent="Root" unique_id=1231317133]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -255.0
+offset_top = 16.0
+offset_right = 430.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="H" type="HBoxContainer" parent="Root/Dialogue" unique_id=371883948]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Face" type="TextureRect" parent="Root/Dialogue/H" unique_id=1983015986]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("4")
+stretch_mode = 5
+
+[node name="V" type="VBoxContainer" parent="Root/Dialogue/H" unique_id=1804732599]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Name" type="Label" parent="Root/Dialogue/H/V" unique_id=1329729337]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.82, 0.47, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 18
+text = "Lumi"
+
+[node name="Text" type="Label" parent="Root/Dialogue/H/V" unique_id=2125012232]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="Ring" type="Control" parent="Root" unique_id=1579759964]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -192.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = 188.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5")
+
+[node name="Time" type="Label" parent="Root/Ring" unique_id=2052640131]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -14.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.86, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 34
+text = "30:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sub" type="Label" parent="Root/Ring" unique_id=1742436243]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 28.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.75, 0.69, 0.86, 1)
+theme_override_font_sizes/font_size = 13
+text = "quiet time left"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TakeBack" type="Button" parent="Root" unique_id=1180349050]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -190.0
+offset_top = 196.0
+offset_right = -26.0
+offset_bottom = 240.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 15
+text = "Take phone back"
+
+[node name="Prompt" type="Button" parent="Root" unique_id=52480196]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("gold")
+text = "[E]  Rest phone"
+
+[node name="Pause" type="ColorRect" parent="Root" unique_id=731227253]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.055, 0.04, 0.11, 0.65)
+
+[node name="Center" type="CenterContainer" parent="Root/Pause" unique_id=884594297]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="V" type="VBoxContainer" parent="Root/Pause/Center" unique_id=1532545035]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Big" type="Label" parent="Root/Pause/Center/V" unique_id=1031209107]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.86, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 44
+text = "Timer paused"
+horizontal_alignment = 1
+
+[node name="Small" type="Label" parent="Root/Pause/Center/V" unique_id=721493660]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.78, 0.92, 1)
+theme_override_font_sizes/font_size = 20
+text = "You left the pond. Your quiet time is waiting for you."
+horizontal_alignment = 1
+
+[node name="Rewards" type="PanelContainer" parent="Root" unique_id=1732638009]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -182.0
+offset_right = 240.0
+offset_bottom = 182.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("gold")
+
+[node name="V" type="VBoxContainer" parent="Root/Rewards" unique_id=1875437077]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Root/Rewards/V" unique_id=1267217284]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.82, 0.47, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 34
+text = "QUEST COMPLETE"
+horizontal_alignment = 1
+
+[node name="RewardSub" type="Label" parent="Root/Rewards/V" unique_id=2067703134]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.74, 0.89, 1)
+theme_override_font_sizes/font_size = 15
+text = "You rested your phone for 30 minutes"
+horizontal_alignment = 1
+
+[node name="Rows" type="VBoxContainer" parent="Root/Rewards/V" unique_id=944616115]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Row0" type="PanelContainer" parent="Root/Rewards/V/Rows" unique_id=1484113440]
+layout_mode = 2
+theme_override_styles/panel = SubResource("row")
+
+[node name="H" type="HBoxContainer" parent="Root/Rewards/V/Rows/Row0" unique_id=1745199625]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Icon" type="TextureRect" parent="Root/Rewards/V/Rows/Row0/H" unique_id=1530600130]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="V" type="VBoxContainer" parent="Root/Rewards/V/Rows/Row0/H" unique_id=896106278]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Head" type="Label" parent="Root/Rewards/V/Rows/Row0/H/V" unique_id=680724446]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.86, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 18
+text = "+30 Light"
+
+[node name="Sub" type="Label" parent="Root/Rewards/V/Rows/Row0/H/V" unique_id=509230750]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.77, 0.73, 0.89, 1)
+theme_override_font_sizes/font_size = 13
+text = "Lumi's flame grows brighter"
+
+[node name="Row1" type="PanelContainer" parent="Root/Rewards/V/Rows" unique_id=1165820211]
+layout_mode = 2
+theme_override_styles/panel = SubResource("row")
+
+[node name="H" type="HBoxContainer" parent="Root/Rewards/V/Rows/Row1" unique_id=738565279]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Icon" type="TextureRect" parent="Root/Rewards/V/Rows/Row1/H" unique_id=1921075756]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="V" type="VBoxContainer" parent="Root/Rewards/V/Rows/Row1/H" unique_id=1438896775]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Head" type="Label" parent="Root/Rewards/V/Rows/Row1/H/V" unique_id=1558830864]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.86, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 18
+text = "Moonlit Lotus"
+
+[node name="Sub" type="Label" parent="Root/Rewards/V/Rows/Row1/H/V" unique_id=299010803]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.77, 0.73, 0.89, 1)
+theme_override_font_sizes/font_size = 13
+text = "New decoration for your Sky Sanctuary"
+
+[node name="Row2" type="PanelContainer" parent="Root/Rewards/V/Rows" unique_id=1961887748]
+layout_mode = 2
+theme_override_styles/panel = SubResource("row")
+
+[node name="H" type="HBoxContainer" parent="Root/Rewards/V/Rows/Row2" unique_id=112313871]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Icon" type="TextureRect" parent="Root/Rewards/V/Rows/Row2/H" unique_id=243147808]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="V" type="VBoxContainer" parent="Root/Rewards/V/Rows/Row2/H" unique_id=52318109]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Streak" type="Label" parent="Root/Rewards/V/Rows/Row2/H/V" unique_id=510089859]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.86, 1)
+theme_override_fonts/font = ExtResource("1")
+theme_override_font_sizes/font_size = 18
+text = "Quiet Keeper · Day 1"
+
+[node name="Sub" type="Label" parent="Root/Rewards/V/Rows/Row2/H/V" unique_id=197241224]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.77, 0.73, 0.89, 1)
+theme_override_font_sizes/font_size = 13
+text = "Rest daily to grow your streak"
+
+[node name="Continue" type="Button" parent="Root/Rewards/V" unique_id=626365917]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "  Continue  "
+
+[node name="ExitButton" type="Button" parent="Root" unique_id=1354363777]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1140.0
+offset_top = 20.0
+offset_right = 1260.0
+offset_bottom = 75.0
+text = "Exit
+"

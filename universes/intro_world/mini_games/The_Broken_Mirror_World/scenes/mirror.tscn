@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dp501wwunp423" path="res://universes/intro_world/mini_games/The_Broken_Mirror_World/scripts/mirror.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mirror"]
+size = Vector2(210, 290)
+
+[node name="BrokenMirror" type="Node2D"]
+scale = Vector2(0.62, 0.62)
+z_index = 2
+script = ExtResource("1")
+
+[node name="MirrorCollision" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MirrorCollision"]
+shape = SubResource("RectangleShape2D_mirror")

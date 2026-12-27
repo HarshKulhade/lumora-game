@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://df1ra83vbxpca"]
+
+[ext_resource type="Script" uid="uid://6d3vqwijnvi8" path="res://universes/intro_world/mini_games/The_Broken_Mirror_World/scripts/ui.gd" id="1"]
+
+[node name="GameUI" type="CanvasLayer" unique_id=2105771402]
+script = ExtResource("1")

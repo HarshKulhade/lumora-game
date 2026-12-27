@@ -1,0 +1,89 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cwltvghob1w4f" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_down_0.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cda0ws4whqg6n" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_down_1.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://djxk3racinuhu" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_down_2.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ckipnxp3fgpom" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_down_3.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cvp13ihe1t20j" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_right_0.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cguij3bcb2bhd" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_right_1.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bss5bsh6k8cfb" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_right_2.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dh80x5rgop0es" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_right_3.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://drft1lmc5no4f" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_up_0.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dfl4087krvr3n" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_up_1.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://btr4io75kr0fq" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_up_2.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://df5l2uh135xi1" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_up_3.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cihjrlh5y8km7" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_left_0.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://c7c7lm4au806m" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_left_1.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://c0uhmn2sw2r52" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_left_2.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://c15xrcus07o7f" path="res://universes/intro_world/mini_games/still-pond/assets/characters/player_left_3.png" id="16"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": true,
+"name": &"down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}],
+"loop": true,
+"name": &"right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}],
+"loop": true,
+"name": &"up",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}],
+"loop": true,
+"name": &"left",
+"speed": 8.0
+}]
