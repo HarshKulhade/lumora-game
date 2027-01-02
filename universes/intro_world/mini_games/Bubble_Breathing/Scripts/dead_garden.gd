@@ -178,7 +178,6 @@ func _on_continue_garden_button_pressed() -> void:
 func _on_return_lumora_button_pressed() -> void:
 
 	print("Returning to Lumora!")
-	get_tree().quit()
 
 
 func _on_exit_button_pressed() -> void:
@@ -194,4 +193,10 @@ func _on_stay_button_pressed() -> void:
 
 func _on_confirm_exit_button_pressed() -> void:
 
-	get_tree().quit()
+	if SceneManager.is_transitioning():
+		return
+
+	
+	await SceneManager.return_to_hub(
+		&"BrokenMirrorReturnSpawn"
+	)

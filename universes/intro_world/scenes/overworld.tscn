@@ -223,19 +223,21 @@ position = Vector2(-29, -13)
 layer = 5
 
 [node name="Hud" parent="HudLayer" unique_id=1930001002 instance=ExtResource("11_hud")]
-offset_left = -4.0
-offset_top = 17.0
-offset_right = -4.0
-offset_bottom = 17.0
+anchors_preset = -1
+anchor_bottom = 1.0150001
+offset_left = 6.0
+offset_top = -2.0
+offset_right = -3.0
+offset_bottom = 0.19995117
 
 [node name="minigames" type="Node2D" parent="." unique_id=1968209585]
 
-[node name="minigame_teleporter" parent="minigames" unique_id=4159681 instance=ExtResource("12_rklxl")]
+[node name="StillPond" parent="minigames" unique_id=4159681 instance=ExtResource("12_rklxl")]
 position = Vector2(1404, -530)
 prompt_text = "Play Stillpond"
 target_scene = "uid://dee6be5gohiq8"
 
-[node name="minigame_teleporter2" parent="minigames" unique_id=492500769 instance=ExtResource("12_rklxl")]
+[node name="MindMatch" parent="minigames" unique_id=492500769 instance=ExtResource("12_rklxl")]
 position = Vector2(859, -104)
 prompt_text = "Play Mind Match"
 target_scene = "res://universes/intro_world/mini_games/mind-match/Scenes/mind_memory.tscn"
@@ -244,7 +246,7 @@ target_scene = "res://universes/intro_world/mini_games/mind-match/Scenes/mind_me
 position = Vector2(859, -36)
 metadata/spawn_tag = &"mind_match_return"
 
-[node name="minigame_teleporter3" parent="minigames" unique_id=1682764114 instance=ExtResource("12_rklxl")]
+[node name="BubbleBreathing" parent="minigames" unique_id=1682764114 instance=ExtResource("12_rklxl")]
 position = Vector2(730, -569)
 prompt_text = "Play BubbleBreathing"
 target_scene = "uid://mgh2f7mhey2i"
